@@ -1,0 +1,39 @@
+P010: I was kind of interested, I know you were… you were trying to keep it short, just in the interest of time, but I was interested in
+P010: Being able to categorize or somehow rank the influence of stakeholders.
+P010: Kind of at the beginning, and I'm curious about that. Just would like to learn a little bit more about that, and how you would use that information.
+P012: I was… Also interested in the weighting of people's responses.
+P010: In terms of how much weight or how much influence.
+P012: Any one stakeholder has in the process as a whole.
+P009: Well, from a GIS, I'm a GIS person, so… What that looks like,
+P009: in that respect, in that perspective from that perspective, is… I've seen a few… so I work for [local government]. We… we have a dashboard, we have a web map.
+P009: But we're ramping up our presence and just kind of seeing what
+P009: how you use Survey… Survey123, how you use some of the ESRI,
+P009: Applications to execute some of this stuff to help… help this along.
+P009: And sorry about my cameras. I have my laptop, and it's a completely different spot, because I have big screens, and my camera's a little delayed here, sorry about that.
+P009: [names redacted]?
+P012: I had no particular expectation or agenda coming into it, so…
+P012: I was just interested to kind of hear what you were sharing and kind of see where you were coming from on it. So, I…
+P012: I didn't really not learn something that I was looking forward to, if that… if that's helpful.
+P009: Yeah, that's a fair assessment. I think
+P009: I just… I actually just saw this from an old colleague of mine mentioning how,
+P009: it would be helpful to… to interact with this, and again, I'm…
+P009: you know, in an emergency management aspect of my job, and I just… I didn't really have a quote-unquote expectation of what to, you know…
+P009: to learn or not learn, it was kind of open for me as well.
+P010: I was just kind of thinking the… in the information that was presented, is the idea on these projects that it's the IT person that's running the project, or is it the emergency management staff that is running the project? Because I…
+P010: Do a lot of both, and…
+P010: So to understand, yeah, which.
+P010: Yeah, I think, just in the city where I work, it can be a little challenging to know who the owner of the project is, if it's the person requesting
+P010: the service, or the end result, or if it's the IT staff that's providing or enabling the project. So, sometimes the line gets a little blurry, and things can get derailed because the roles are not clear.
+P012: I will share one thing that, as I've listened to the overall discussion,
+P012: It's… it's clear that the perspective
+P012: that you were offering today was largely from, and understandably so, a much larger jurisdiction than the one where I work.
+P012: So, I'm in a [small] county.
+P012: And I'm in a [small] GIS shop, and we support all aspects of county operation, including emergency management.
+P012: So I serve a pretty heavy role in emergency management as well. And I have to wear a lot of different hats, so a lot of the disconnects that you were talking about don't really occur here, because we're so small and intimate. We overlap so much.
+P012: So, just… just some fair perspective that the emergency management world, and even the GIS world, in small jurisdictions.
+P012: Can be a much different walk.
+P012: Then, in the larger jurisdictions where you have resources and staff to kind of break things out into individual silos or into individual areas of subject matter expertise.
+P012: I'm not saying one's better or not, or one's better or worse. They're just different, and it's a different vibe, and it's a different experience, but when you're getting your teeth kicked in from a natural disaster, it doesn't make any difference. You gotta get that job done.
+P012: And so… For us, in the… in the small jurisdiction world, Relationship matters tremendously.
+P012: And that prior existing relationship matters tremendously. And so, to your point, the communication aspect of that is absolutely critical, because if I can't talk to the people that I'm working with, it's a problem, because there's nobody else to do it.
+P012: So, just… I'll just add that for what it's worth.

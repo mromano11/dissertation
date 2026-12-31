@@ -1,0 +1,122 @@
+P013: Before we get into discussion.
+P013: Please.
+P013: I, I guess the question I have is, again, what is your audience for this presentation?
+P013: Who are you trying… I guess the question is, what are you trying.
+P013: Yeah.
+P013: Okay…
+P013: That's a huge…
+P013: Okay.
+P013: I will say, I did not learn a lot.
+P013: And this goes back to, sort of…
+P013: I guess the audience that you're trying, and what you're trying to… Dude.
+P013: Now I understand a little bit more… about…
+P013: your use of language, as I said. It seemed to me, as we were going through the presentation, and
+P013: Testing is, again, there was, like, 3 audiences there.
+P013: Which is a little unusual. The, again, a developer who has a tool but is not good at project management.
+P013: A project manager who…
+P013: Wants to manage an emergency management project, to develop a tool, and then… then an emergency management organization who is interested in potentially getting a tool.
+P013: So, that's what was confusing for me about what I'm… what I was expected to learn.
+P013: Because, again, I guess part of the problem is I have [several decades of experience]
+P013: [For several decades], I've been a project manager overseeing projects, I've been an EM,
+P013: Etc. So, I've been trying to think about if I was fresh to this, etc, how does this sort of apply? So, I guess maybe that's something to, I guess, think about, is maybe, again, if you're… if you're… if you're… what you… if what you're trying to do, I guess, is to get these groups in the room and…
+P013: Telp… teach them that They need to talk to each other, and how to talk to each other.
+P013: That's a little different than what
+P013: This came across to me as?
+P013: Well, again, it's, it felt like…
+P013: The beginning of it was about project management.
+P013: Here's how you manage projects, here's why communications is important in project management, etc.
+P013: And then this middle section, when you started talking about the various phases, that felt like, to me about, here's the things that you need to consider in a tool.
+P013: And then kind of spursed in there was this idea that if I'm looking to do something, these are the things that I need to consider.
+P014: I mean, I'm kind of the same, because I've had a lot of this with,
+P014: mitigating emergencies. So, I think that…
+P014: what's important? Well, I guess what I learned is, I think that
+P014: All of us know that there is an issue with common operating pictures.
+P013: And how we share information.
+P014: Across different… Whether it's public works to,
+P014: the police department, the fire department, federal government, all the different branches of federal government, from, you know, I… I've been in the fire service for [many] years, and for…
+P014: [Many] of those years, I've been on, [an urban search-and-rescue team]. So, I respond to emergencies. I've been all over the country, for different responses. And,
+P014: Our biggest headache is… is…
+P014: communication as far as a common operating picture. Now, right now, FEMA uses a tool
+P014: Called SARCOP, which is Search and Rescue Common Operating Picture, and it will interface with other tools so that we can glean data. So, an example from Hurricane Helene last, last fall.
+P014: Which, you know, really devastated the Carolinas.
+P014: North Carolina uses a product called TAC. TAC was developed by the military.
+P014: And it gives us location information, we can lay down tracks, we can mark buildings, all the things that you can do in SARCOP can be done in TAC. Well, TAC
+P014: Has an interface.
+P014: to…
+P014: Sarkop, and they were able to share their information instead of having to recreate or redo a lot of the steps and work that was done.
+P014: prior. So… The biggest problem that we have in public safety right now
+P014: is the fact that we don't have one common operating picture, because everybody wants to sell you something. For $200,000, you can go this way, or you can go this way, and everybody wants to sell you something, and it's the same with everyone else. Everybody's got their own tool.
+P014: But nothing talks to each other.
+P014: Everybody's making money, but it's not making us more efficient when it comes to responding and mitigating emergencies and disasters.
+P014: So… I guess my takeaway from this, or what I would recommend, is that, since
+P014: every April 15th.
+P014: in our taxes, we're paying for tack already. It's a great foundation, and we should have, I mean, a volunteer fire department can spin one up on a Raspberry Pi. It doesn't cost…
+P014: hardly anything to do that sort of thing, and build it off from that. That's our foundation. And these other products, whatever anybody else is using.
+P014: You know, I'll just name a couple, Tablet Command, or FirstDo, or Adashi, there's several of them.
+P014: they should be able to take data from TAC,
+P014: or interface in some way with it. Because you've got to have that positive foundation. And, you know, you look back at…
+P014: the 9-11 Commission and what they looked at. One of the problems after 9-11 occurred was communication.
+P014: You know, you got all these agencies coming in for mutual aid to help out, and nobody could talk to anybody.
+P014: So that's what spurred
+P014: FirstNet Authority, and taken over those, analog television frequencies, and using that band for, now it's band 14, that we use for public safety needs. And, that's how FirstNet Network was, was developed.
+P014: And, all the radio companies, they're all working so their systems will interact and work with each other. So, from a communication standpoint, they've done that, on the, you know, push-to-talk side of things, but…
+P014: that common operating picture is still lacking. We're way behind on that, and that's really where the focus needs to be in emergency management, because, you know, a good friend of mine, who is [an emergency manager in another jurisdiction].
+P014: He's got a wall.
+P014: of screens, and he can set those up to show different things, whether it's the weather or different common operating pictures. But that wall, that million dollar wall, will only hold so much information, and everyone that walks in there's got a different common operating picture.
+P014: So, he can't show them all.
+P014: what are we doing here? You know? That's why we need to have that common foundation of a common operating picture, and if you've got a tool that you use, it ought to be able to talk to that one common operating picture that everyone can see in emergency management.
+P014: That's my two cents. That's my TED talk for the day.
+P013: Well, it's all… I mean, from my perspective, it's already long.
+P013: And again, I go… I guess I go back to what is the objectives at the end of the day?
+P013: If the objectives of the end of the day is to stress the importance of communication, between entities.
+P013: You're placing the overlay of…
+P013: the emergency management side, and I agree with [the participant], I mean, there are more apps, there are more things out there you can buy, purchase, plug in, and whatever else.
+P013: Certainly…
+P013: there could be, if you wanted to… if you wanted to end in that discussion that you was talking about, is the importance of a common operating picture. That would probably be sort of… if these are the objectives, that would be sort of the… the wrap-up with the whole idea of
+P013: whatever it is, and what is important is that everyone unders… everyone has the understanding of what is happening.
+P013: So, I mean, again, many ways, that's the purpose of a EOC or a unified command situation. That is the idea of why everybody's there, and everyone under… so everyone can understand what the picture is.
+P013: But that would probably be the piece. But again, I think you would need
+P013: You would need to, again, walk through this with… if those are the objectives, then that's…
+P013: I think you need to be tweaking, sort of, your language and how you're walking through this
+P013: more, and again, certainly trying to give examples is not a bad thing, but again, it's just sort of like, okay, why am I… why are we talking about this thing here, or that… why am I talking about disasters? Okay, great, we all know disasters occur.
+P014: Yeah, I agree, and I'm gonna get back on my soapbox.
+P014: common operating picture. It really, it really starts there, and…
+P014: I tell you, it was a game changer for us. We used TAC before the DoD kicked us off from their servers, because we could see their stuff, too.
+P014: So the last hurricane season that we used was, 2018.
+P014: And, that was Hurricane Florence that hit the Carolinas.
+P014: Since then, we've been on the Esri tools with Survey123, Quick Capture, and Field Maps. That information feeds right into SARCOP, which is an Esri tool.
+P014: So…
+P014: Esri and Google Maps are the two most common maps today, and building off from that as well, you can put 3D mapping in this so that you can actually go through and clear buildings, not just
+P014: Markham.
+P014: So, if you're going room by room, now you can have floor plans in there, and literally go through them, so…
+P014: It really comes down to everybody's got to be able to see what everyone else is doing, and when we upload data in SARCOP,
+P014: The minute it hits the network, they're looking at it in Washington, D.C. They see everything that's going on.
+P014: TAC…
+P014: As long as you're federated with the servers that are out there being used at the time, is immediate.
+P014: You're immediately getting the information. So, and you're seeing the tracks, but
+P014: The challenge with the Esri tools is they're not quite there yet with that… that side of tracking.
+P014: So…
+P014: Bottom line is, we need a solid foundation first. I believe that foundation is TAC, personally, and
+P014: Then other tools can start feeding information into TAC, or…
+P014: SARCOP, or, you know, whatever is decided on a level far above me.
+P014: Well, I think you need to include
+P014: the names of the stakeholders involved in emergency management. So, you've got these
+P014: companies coming in from all over the country, the tree trimmers that'll come in. All they're doing is cutting down trees and removing them. You got the, power consortiums that are moving in, and they're…
+P014: tasked with…
+P014: Taking down the power poles, putting up new poles, and restoring power to the area. Water companies, you know, you name it. Everyone involved in mitigating an incident.
+P014: Should be considered as those stakeholders. Just name them, versus just saying stakeholders. That would be my suggestion.
+P013: Yeah, I think you certainly agree that you could give examples, but unfortunately, depending on where you are in the country.
+P013: The stakeholders change.
+P014: Sure.
+P013: So, Florida, Southeast, Northeast, you've got.
+P014: From the disaster itself.
+P013: Yeah, you got debris companies. So, again, you can get, I think, get some examples of, sort of, what… who or what stakeholders are. And again, I go back to, sort of, the purpose of the training and who the audience is. Again, if you're going back to, well, this is project management, and as a project manager, I have… I need to make sure my customer
+P013: My client…
+P013: we're involving all the right people, and oh, by the way, as you did, don't forget to be asking these questions, and to make sure that you go… you run through the list of, again, who… who are the local, quote-unquote stakeholders in… in… in all that. Because again, you're… you're… even your governance varies across the country. Here in [state redacted], the counties do nothing.
+P013: They do the jails, and they do the,
+P013: And they do the, the nursing home.
+P013: All emergency management is done at the local level or the state. So, from an emergency management standpoint, counties don't matter here in [state redacted].
+P013: So, they would not be a stakeholder.
+P013: So that's, again, back to, I think, as you do, you certainly can give examples throughout it, but I still circle back to, really, who are we trying to educate, and who, at the end of the day, are we, again, are you appealing to in this process?
+P013: Stop it.
+P013: Normally you can. You should be able to as the…
